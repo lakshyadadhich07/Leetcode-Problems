@@ -1,45 +1,25 @@
 class Solution {
 public:
-bool searchinRow(vector<vector<int>>&matrix,int target,int row)//O(log n)
+bool searchMatrix(vector<vector<int>>&mat,int target)//O(log n)
 {
-    int n=matrix[0].size();
-    int st=0,end=n-1;
-    while(st<=end)
-    {
-        int mid=st+(end-st)/2;
-        if(target==matrix[row][mid])
+     int col=mat[0].size(),row=mat.size();
+        for(int i=0;i<row;i++)
         {
-            return true;
-        }
-        else if(target>matrix[row][mid])
-        {
-            st=mid+1;
-        }
-        else
-        {
-            end=mid-1;
-        }
-    }
-    return false;
-}
-    bool searchMatrix(vector<vector<int>>& matrix, int target) {//O(log m)
-        int m=matrix.size(),n=matrix[0].size();
-        int startrow=0,endRow=m-1;
-        while(startrow<=endRow)
-        {
-            int midRow=startrow+(endRow-startrow)/2;
-            if(target>=matrix[midRow][0] && target<=matrix[midRow][n-1])
+            int low=0,high=col-1;
+            if(target<=mat[i][high] && target>=mat[i][low])
             {
-                return searchinRow(matrix,target,midRow);
+                while(low<=high)
+                {
+                int mid=low+(high-low)/2;
+                if(mat[i][mid]==target) return true;
+                else if(mat[i][mid]>target) high=mid-1;
+                else low=mid+1;
+
+
+                 }
             }
-            else if(target>=matrix[midRow][n-1])
-            {
-                startrow=midRow+1;
-            }
-            else{
-                endRow=midRow-1;
-            }
+            
         }
         return false;
-    }
+ }
 };
