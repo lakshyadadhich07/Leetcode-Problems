@@ -7,11 +7,11 @@ public:
        {
             ans[i]=ans[i-1]*nums[i-1];
        } 
-       int suffix=1;
+       int suff=1;
        for(int i=n-2;i>=0;i--)
        {
-        suffix*=nums[i+1];
-        ans[i]*=suffix;
+        suff*=nums[i+1];
+        ans[i]*=suff;
        }
        return ans;
     }
