@@ -11,9 +11,9 @@ public:
                 }
             }
         }
-        int n = s2.size();
-        for (int i = 0; i < n / 2; i++) {
-            if (s2[i] != s2[n - i - 1]) {
+        int nn = s2.size();
+        for (int i = 0; i < nn / 2; i++) {
+            if (s2[i] != s2[nn - i - 1]) {
                 return false;
             }
         }
