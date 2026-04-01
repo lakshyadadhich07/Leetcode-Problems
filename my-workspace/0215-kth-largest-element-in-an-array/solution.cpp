@@ -1,24 +1,19 @@
 class Solution {
 public:
-    int findKthLargest(vector<int>& nums, int k) {
-        map<int,int,greater<int>>mpp;
-        for(int i=0;i<nums.size();i++)
+    int findKthLargest(vector<int>& arr, int k) {
+         priority_queue<int,vector<int>,greater<int>>p;
+        for(int i=0;i<k;i++)
         {
-            mpp[nums[i]]++;
+            p.push(arr[i]);
         }
-        int cnt=0;
-        for(auto it:mpp)
+        for(int i=k;i<(int)arr.size();i++)
         {
-            if(it.second+cnt<k)
+            if(p.top()<arr[i])
             {
-                cnt+=it.second;
-                continue;
-            } 
-            else
-            {
-                return it.first;
+                p.pop();
+                p.push(arr[i]);
             }
         }
-        return -1;
+        return p.top();
     }
 };
