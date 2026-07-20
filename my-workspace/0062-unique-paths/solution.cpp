@@ -1,17 +1,19 @@
 class Solution {
 public:
-    
-    long long nCr(int n,int r)
-    {
-        long long t=1;
-        r=min(r,n-r);
-        for(int i=1;i<=r;i++)
-        {
-            t=t*(n-r+i)/i;
-        }
-        return t;
-    }
     int uniquePaths(int m, int n) {
-        return nCr(m+n-2,m-1);
+        vector<vector<int>>dp(m,vector<int>(n,0));
+        dp[m-1][n-1]=1;
+        for(int i=m-1;i>=0;i--)
+        {
+            for(int j=n-1;j>=0;j--)
+            {
+                if(i==m-1 &&j==n-1) continue;
+                int up=0,down=0;
+                if(i+1<m) up=dp[i+1][j];
+                if(j+1<n)  down=dp[i][j+1];
+                dp[i][j]=up+down;
+            }
+        }
+        return dp[0][0];
     }
 };
