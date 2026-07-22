@@ -1,0 +1,14 @@
+class Solution {
+public:
+    string convertToTitle(int columnNumber) {
+        string ans="";
+        while(columnNumber)
+        {
+            columnNumber--;
+            int rem=columnNumber%26;
+            ans=char('A'+rem)+ans;
+            columnNumber/=26;
+        }
+        return ans;
+    }
+};
