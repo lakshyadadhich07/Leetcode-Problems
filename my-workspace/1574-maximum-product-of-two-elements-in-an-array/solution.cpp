@@ -1,0 +1,17 @@
+class Solution {
+public:
+    int maxProduct(vector<int>& nums) {
+        int n=nums.size();
+        int mx1=0,mx2=0;
+        for(int i=0;i<n;i++){
+            if(mx1<nums[i]){
+                mx2=mx1;
+                mx1=nums[i];
+            }
+            else if(mx2<nums[i]){
+                mx2=nums[i];
+            }
+        }
+        return (mx1-1)*(mx2-1);
+    }
+};
