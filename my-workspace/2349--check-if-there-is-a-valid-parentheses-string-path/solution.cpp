@@ -3,6 +3,7 @@ public:
     bool hasValidPath(vector<vector<char>>& grid) {
         int m=grid.size(),n=grid[0].size();
         if(grid[m-1][n-1]=='('||grid[0][0]!='(') return false;
+        if((m+n-1)%2)return false;
         vector<vector<vector<int>>> dp(m, vector<vector<int>>(n, vector<int>(m+n+1, 0)));
         dp[0][0][1] = 1;
         for(int i=0; i<m; i++) {
