@@ -1,22 +1,12 @@
 class Solution{	
 	public:
 		bool check(vector<int>& nums){
-            vector<int>s=nums;
-            sort(s.begin(),s.end());
-			for(int x=0;x<nums.size();x++)
-			{
-                bool ok=true;
-				for(int i=0;i<nums.size();i++)
-                {
-                    if(nums[i]!=s[(i+x)%nums.size()])
-                    {
-                        ok=false;
-                        break;
-                        
-                    }
-                }
-                if(ok) return true;
-			}
-			return false;
+           bool fault = 0;
+        int n = nums.size();
+        for (int i = 0; i < n; i++)
+            if (nums[i] > nums[(i + 1) % n] && exchange(fault, 1))
+                return 0;
+
+        return 1;
 		}
 };
