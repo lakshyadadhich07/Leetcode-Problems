@@ -21,16 +21,15 @@ public:
             todo.pop();
             TreeNode* node=p.first;
             int x=p.second.first,y=p.second.second;
-            nodes[x][y].insert(node->val);
+            nodes[y][x].insert(node->val);
             if(node->left)
             {
-                todo.push({node->left,{x-1,y+1}});
+                todo.push({node->left,{x+1,y-1}});
             }
             if(node->right)
             {
-                 todo.push({node->right,{x+1,y+1}});
+                todo.push({node->right,{x+1,y+1}});
             }
-
         }
         vector<vector<int>>ans;
         for(auto p:nodes)
@@ -40,7 +39,6 @@ public:
                 col.insert(col.end(), q.second.begin(), q.second.end());
             }
             ans.push_back(col);
-
         }
         return ans;
     }
