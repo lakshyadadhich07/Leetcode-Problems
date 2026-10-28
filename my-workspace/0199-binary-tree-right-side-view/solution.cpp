@@ -11,30 +11,22 @@
  */
 class Solution {
 public:
+    void recursion(TreeNode* root,int level,auto &mp)
+    {
+        if(root==NULL) return;
+        if(!mp.count(level)) mp[level]=root->val;
+        recursion(root->right,level+1,mp);
+        recursion(root->left,level+1,mp);
+    }
     vector<int> rightSideView(TreeNode* root) {
-        vector<vector<int>>ans;
-        if(!root) return {};
-        queue<TreeNode*>q;
-        q.push(root);
-        while(!q.empty())
+        unordered_map<int,int>mp;
+        recursion(root,0,mp);
+        vector<int>ans;
+        for(int i=0;;i++)
         {
-            int sz=q.size();
-            vector<int>l;
-            for(int i=0;i<sz;i++)
-            {
-                TreeNode* node=q.front();
-                q.pop();
-                if(node->left!=NULL) q.push(node->left);
-                if(node->right!=NULL) q.push(node->right);
-                l.push_back(node->val);
-            }
-            ans.push_back(l);
+            if(mp.count(i)) ans.push_back(mp[i]);
+            else break;
         }
-        vector<int>v;
-        for(int i=0;i<ans.size();i++)
-        {
-            v.push_back(ans[i].back());
-        }
-        return v;
+        return ans;
     }
 };
