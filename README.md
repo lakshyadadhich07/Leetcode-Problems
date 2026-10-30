@@ -7,20 +7,25 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0337-house-robber-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0337-house-robber-iii/) | Medium |
+| [0968-binary-tree-cameras](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0968-binary-tree-cameras/) | Hard |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0337-house-robber-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0337-house-robber-iii/) | Medium |
+| [0968-binary-tree-cameras](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0968-binary-tree-cameras/) | Hard |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0337-house-robber-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0337-house-robber-iii/) | Medium |
+| [0968-binary-tree-cameras](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0968-binary-tree-cameras/) | Hard |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0337-house-robber-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0337-house-robber-iii/) | Medium |
+| [0968-binary-tree-cameras](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0968-binary-tree-cameras/) | Hard |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0337-house-robber-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0337-house-robber-iii/) | Medium |
+| [0968-binary-tree-cameras](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0968-binary-tree-cameras/) | Hard |
 <!---LeetCode Topics End-->
