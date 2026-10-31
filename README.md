@@ -32,9 +32,18 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0477-total-hamming-distance](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0477-total-hamming-distance/) | Medium |
 | [3665-twisted-mirror-path-count](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3665-twisted-mirror-path-count/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3665-twisted-mirror-path-count](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3665-twisted-mirror-path-count/) | Medium |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0477-total-hamming-distance](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0477-total-hamming-distance/) | Medium |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0477-total-hamming-distance](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0477-total-hamming-distance/) | Medium |
 <!---LeetCode Topics End-->
