@@ -8,6 +8,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0337-house-robber-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0337-house-robber-iii/) | Medium |
 | [0968-binary-tree-cameras](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0968-binary-tree-cameras/) | Hard |
+| [3665-twisted-mirror-path-count](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3665-twisted-mirror-path-count/) | Medium |
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -28,4 +29,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0337-house-robber-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0337-house-robber-iii/) | Medium |
 | [0968-binary-tree-cameras](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0968-binary-tree-cameras/) | Hard |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3665-twisted-mirror-path-count](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3665-twisted-mirror-path-count/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3665-twisted-mirror-path-count](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3665-twisted-mirror-path-count/) | Medium |
 <!---LeetCode Topics End-->
