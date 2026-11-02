@@ -22,7 +22,7 @@ public:
         return root;
     }
     TreeNode* buildTree(vector<int>& preorder, vector<int>& inorder) {
-        map<int,int>mpp;
+        unordered_map<int,int>mpp;
         for(int  i=0;i<inorder.size();i++) mpp[inorder[i]]=i;
         TreeNode *root=build(preorder,0,preorder.size()-1,inorder,0,inorder.size()-1,mpp);
         return root;
