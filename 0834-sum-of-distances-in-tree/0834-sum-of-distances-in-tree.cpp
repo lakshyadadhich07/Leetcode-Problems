@@ -4,7 +4,7 @@ public:
     vector<int>counter,res;
     void dfs(int i,int p=-1)
     {
-        for(auto u:v[i])
+        for(auto &u:v[i])
         {
             if(u==p) continue;
             dfs(u,i);
@@ -15,7 +15,7 @@ public:
     }
     void dfs2(int i,int n,int p=-1)
     {
-        for(auto u:v[i])
+        for(auto &u:v[i])
         {
             if(u==p) continue;
             res[u]=res[i]-counter[u]+n-counter[u];
