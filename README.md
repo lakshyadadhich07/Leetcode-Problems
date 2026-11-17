@@ -14,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1220-count-vowels-permutation](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1220-count-vowels-permutation/) | Hard |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
+| [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3459-length-of-longest-v-shaped-diagonal-segment/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3665-twisted-mirror-path-count/) | Medium |
@@ -139,6 +140,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0640-solve-the-equation](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0640-solve-the-equation/) | Medium |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -175,6 +177,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0611-valid-triangle-number](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0611-valid-triangle-number/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
