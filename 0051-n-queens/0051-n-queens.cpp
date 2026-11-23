@@ -38,6 +38,7 @@ public:
     }
     vector<vector<string>> solveNQueens(int n) {
         queenCol.resize(n);
+        if(n==2 || n==3) return ans;
         solve(0,n);
         return ans;
     }
