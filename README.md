@@ -117,6 +117,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0397-integer-replacement](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0397-integer-replacement/) | Medium |
 | [0611-valid-triangle-number](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0611-valid-triangle-number/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3228-maximum-number-of-operations-to-move-ones-to-the-end/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
@@ -160,6 +161,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2243-calculate-digit-sum-of-a-string](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
+| [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3228-maximum-number-of-operations-to-move-ones-to-the-end/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -172,6 +174,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1519-number-of-nodes-in-the-sub-tree-with-the-same-label](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1519-number-of-nodes-in-the-sub-tree-with-the-same-label/) | Medium |
+| [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3228-maximum-number-of-operations-to-move-ones-to-the-end/) | Medium |
 ## Bitmask
 | Problem Name | Difficulty |
 | ------- | ------- |
