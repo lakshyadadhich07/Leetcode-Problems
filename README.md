@@ -74,6 +74,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0611-valid-triangle-number](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0611-valid-triangle-number/) | Medium |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1352-product-of-the-last-k-numbers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1882-process-tasks-using-servers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -146,6 +147,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0525-contiguous-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0525-contiguous-array/) | Medium |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
+| [1357-apply-discount-every-n-orders](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1519-number-of-nodes-in-the-sub-tree-with-the-same-label](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1519-number-of-nodes-in-the-sub-tree-with-the-same-label/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -250,6 +252,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1357-apply-discount-every-n-orders](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Data Stream
 | Problem Name | Difficulty |
 | ------- | ------- |
