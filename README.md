@@ -41,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0834-sum-of-distances-in-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0834-sum-of-distances-in-tree/) | Hard |
 | [0968-binary-tree-cameras](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0968-binary-tree-cameras/) | Hard |
 | [0979-distribute-coins-in-binary-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1372-longest-zigzag-path-in-a-binary-tree/) | Medium |
 | [1519-number-of-nodes-in-the-sub-tree-with-the-same-label](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1519-number-of-nodes-in-the-sub-tree-with-the-same-label/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -72,6 +73,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0477-total-hamming-distance](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0477-total-hamming-distance/) | Medium |
 | [0525-contiguous-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0525-contiguous-array/) | Medium |
 | [0611-valid-triangle-number](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0611-valid-triangle-number/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1352-product-of-the-last-k-numbers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
@@ -137,6 +139,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0611-valid-triangle-number](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0611-valid-triangle-number/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -147,6 +150,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0525-contiguous-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0525-contiguous-array/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1357-apply-discount-every-n-orders](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1519-number-of-nodes-in-the-sub-tree-with-the-same-label](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1519-number-of-nodes-in-the-sub-tree-with-the-same-label/) | Medium |
@@ -166,6 +170,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0640-solve-the-equation](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0640-solve-the-equation/) | Medium |
+| [1202-smallest-string-with-swaps](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -194,6 +199,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
+| [1202-smallest-string-with-swaps](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1519-number-of-nodes-in-the-sub-tree-with-the-same-label](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1519-number-of-nodes-in-the-sub-tree-with-the-same-label/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
@@ -297,4 +303,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1201-ugly-number-iii/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 <!---LeetCode Topics End-->
