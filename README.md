@@ -28,6 +28,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0113-path-sum-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0113-path-sum-ii/) | Medium |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0337-house-robber-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0337-house-robber-iii/) | Medium |
 | [0834-sum-of-distances-in-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0834-sum-of-distances-in-tree/) | Hard |
 | [0968-binary-tree-cameras](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0968-binary-tree-cameras/) | Hard |
@@ -39,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0113-path-sum-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0113-path-sum-ii/) | Medium |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0337-house-robber-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0337-house-robber-iii/) | Medium |
 | [0834-sum-of-distances-in-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0834-sum-of-distances-in-tree/) | Hard |
 | [0968-binary-tree-cameras](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0968-binary-tree-cameras/) | Hard |
@@ -55,6 +57,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0113-path-sum-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0113-path-sum-ii/) | Medium |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0337-house-robber-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0337-house-robber-iii/) | Medium |
 | [0968-binary-tree-cameras](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0968-binary-tree-cameras/) | Hard |
 | [0979-distribute-coins-in-binary-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
@@ -185,6 +188,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0640-solve-the-equation](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0640-solve-the-equation/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
@@ -219,6 +223,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [1202-smallest-string-with-swaps](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
@@ -284,6 +289,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [1352-product-of-the-last-k-numbers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Data Stream
