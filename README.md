@@ -91,6 +91,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1882-process-tasks-using-servers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1882-process-tasks-using-servers/) | Medium |
 | [2097-valid-arrangement-of-pairs](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2747-count-zero-request-servers/) | Medium |
@@ -169,6 +170,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1255-maximum-score-words-formed-by-letters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1357-apply-discount-every-n-orders](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 | [1519-number-of-nodes-in-the-sub-tree-with-the-same-label](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1519-number-of-nodes-in-the-sub-tree-with-the-same-label/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -259,6 +261,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0640-solve-the-equation](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0640-solve-the-equation/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [2295-replace-elements-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Linear Algebra
