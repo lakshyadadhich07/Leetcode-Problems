@@ -12,13 +12,17 @@
 class Solution {
 public:
     bool isValidBST(TreeNode* root) {
-        vector<int>inorder;
         TreeNode* curr=root;
+        TreeNode* prevNode=nullptr;
+        bool ans=true;
         while(curr)
         {
             if(curr->left==NULL)
             {
-                inorder.push_back(curr->val);
+                if (prevNode && prevNode->val>=curr->val) {
+                  ans=false;
+                }
+                prevNode=curr;
                 curr=curr->right;
             }
             else{
@@ -34,17 +38,15 @@ public:
                 }
                 else{
                     prev->right=NULL;
-                    inorder.push_back(curr->val);
+                    if (prevNode && prevNode->val >= curr->val) {
+                        ans=false;
+                    }
+                    prevNode=curr;
                     curr=curr->right;
                 }
 
             }
         }
-        for(int i=0;i<inorder.size()-1;i++)
-        {
-            if(inorder[i]<inorder[i+1]) continue;
-            else return false;
-        }
-        return true;
+        return ans;
     }
 };
