@@ -142,6 +142,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3693-climbing-stairs-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Matrix
@@ -368,6 +369,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
