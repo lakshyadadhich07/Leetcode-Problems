@@ -117,6 +117,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0303-range-sum-query-immutable](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0477-total-hamming-distance](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0477-total-hamming-distance/) | Medium |
@@ -365,6 +366,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
+| [0303-range-sum-query-immutable](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1357-apply-discount-every-n-orders/) | Medium |
 ## Data Stream
@@ -374,6 +376,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0303-range-sum-query-immutable](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0525-contiguous-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0525-contiguous-array/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
