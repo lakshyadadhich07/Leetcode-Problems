@@ -194,6 +194,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3228-maximum-number-of-operations-to-move-ones-to-the-end/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -213,6 +214,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2567-minimum-score-by-changing-two-elements](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2747-count-zero-request-servers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -230,6 +232,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2747-count-zero-request-servers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -262,6 +265,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3228-maximum-number-of-operations-to-move-ones-to-the-end/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3983-subsequence-after-one-replacement/) | Medium |
@@ -278,6 +282,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1255-maximum-score-words-formed-by-letters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 | [1519-number-of-nodes-in-the-sub-tree-with-the-same-label](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1519-number-of-nodes-in-the-sub-tree-with-the-same-label/) | Medium |
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3228-maximum-number-of-operations-to-move-ones-to-the-end/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 ## Bitmask
 | Problem Name | Difficulty |
 | ------- | ------- |
