@@ -33,6 +33,7 @@ public:
     vector<int> leftmostBuildingQueries(vector<int>& heights, vector<vector<int>>& queries) {
         int n=heights.size();
         int *seg=constructtree(heights,n);
+        
         vector<int>result;
         for(auto &q:queries)
         {
