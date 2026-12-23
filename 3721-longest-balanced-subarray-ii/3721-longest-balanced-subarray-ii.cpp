@@ -1,5 +1,6 @@
 class Solution {
 public:
+    //very hard Question->involves segTree+balancing parity
     vector<int>segMax,segMin,lazy;
     int n;
     void propagate(int i,int l,int r)
