@@ -286,6 +286,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0039-combination-sum](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0039-combination-sum/) | Medium |
 | [0051-n-queens](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0051-n-queens/) | Hard |
 | [0113-path-sum-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0113-path-sum-ii/) | Medium |
+| [0967-numbers-with-same-consecutive-differences](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0967-numbers-with-same-consecutive-differences/) | Medium |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 ## Counting
 | Problem Name | Difficulty |
@@ -305,6 +306,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
+| [0967-numbers-with-same-consecutive-differences](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0967-numbers-with-same-consecutive-differences/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1519-number-of-nodes-in-the-sub-tree-with-the-same-label](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1519-number-of-nodes-in-the-sub-tree-with-the-same-label/) | Medium |
