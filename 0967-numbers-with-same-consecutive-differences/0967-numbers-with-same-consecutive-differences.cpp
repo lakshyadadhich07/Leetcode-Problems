@@ -1,34 +1,23 @@
 class Solution {
 public:
-    unordered_set<int>st;
-    void build(string s,int k,int n)
-    {
-        if(s.size()==n)
-        {
-            st.insert(stoi(s));
+    void build(int num, int len, int n, int k, vector<int>& ans) {
+        if (len == n) {
+            ans.push_back(num);
             return;
         }
-        char c=s.back();
-        if(c+k>='0' && c+k<='9'){
-        s.push_back(c+k);
-        build(s,k,n);
-        s.pop_back();
+        int last = num % 10;
+        if (last + k <= 9) {
+            build(num * 10 + last + k, len + 1, n, k, ans);
         }
-        if(c-k>='0' && c-k<='9'){
-        s.push_back(c-k);
-        build(s,k,n);
-        s.pop_back();
+        if (k > 0 && last - k >= 0) {
+            build(num * 10 + last - k, len + 1, n, k, ans);
         }
     }
     vector<int> numsSameConsecDiff(int n, int k) {
-        st.clear();
-        for(char c='1';c<='9';c++)
-        {
-            string s="";
-            s+=c;
-            build(s,k,n);
+      vector<int> ans;
+        for (int d = 1; d <= 9; d++) {
+            build(d, 1, n, k, ans);
         }
-        vector<int>ans(st.begin(),st.end());
         return ans;
     }
 };
