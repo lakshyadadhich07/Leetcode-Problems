@@ -68,6 +68,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0337-house-robber-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0337-house-robber-iii/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0671-second-minimum-node-in-a-binary-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0671-second-minimum-node-in-a-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0834-sum-of-distances-in-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0834-sum-of-distances-in-tree/) | Hard |
 | [0968-binary-tree-cameras](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0968-binary-tree-cameras/) | Hard |
 | [0979-distribute-coins-in-binary-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0979-distribute-coins-in-binary-tree/) | Medium |
@@ -178,6 +179,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0477-total-hamming-distance](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0477-total-hamming-distance/) | Medium |
 | [0640-solve-the-equation](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0640-solve-the-equation/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1201-ugly-number-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1201-ugly-number-iii/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1878-get-biggest-three-rhombus-sums-in-a-grid](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1878-get-biggest-three-rhombus-sums-in-a-grid/) | Medium |
@@ -191,6 +193,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0397-integer-replacement](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0397-integer-replacement/) | Medium |
 | [0477-total-hamming-distance](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0477-total-hamming-distance/) | Medium |
+| [0672-bulb-switcher-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
 ## Greedy
@@ -306,6 +309,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0297-serialize-and-deserialize-binary-tree/) | Hard |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [0967-numbers-with-same-consecutive-differences](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0967-numbers-with-same-consecutive-differences/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1202-smallest-string-with-swaps/) | Medium |
