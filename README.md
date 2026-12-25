@@ -147,6 +147,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
+| [3161-block-placement-queries](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3161-block-placement-queries/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
 | [3411-maximum-subarray-with-equal-products](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
@@ -348,6 +349,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2179-count-good-triplets-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
+| [3161-block-placement-queries](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3161-block-placement-queries/) | Hard |
 | [3477-fruits-into-baskets-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3479-fruits-into-baskets-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3479-fruits-into-baskets-iii/) | Medium |
 ## Simulation
@@ -378,6 +380,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [2179-count-good-triplets-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
+| [3161-block-placement-queries](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3161-block-placement-queries/) | Hard |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3477-fruits-into-baskets-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3479-fruits-into-baskets-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3479-fruits-into-baskets-iii/) | Medium |
@@ -521,6 +524,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [2179-count-good-triplets-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
+| [3161-block-placement-queries](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3161-block-placement-queries/) | Hard |
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -529,6 +533,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2179-count-good-triplets-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
+| [3161-block-placement-queries](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3161-block-placement-queries/) | Hard |
 | [3477-fruits-into-baskets-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3479-fruits-into-baskets-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3479-fruits-into-baskets-iii/) | Medium |
 ## Brainteaser
