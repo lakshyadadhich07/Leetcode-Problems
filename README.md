@@ -155,6 +155,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3477-fruits-into-baskets-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3479-fruits-into-baskets-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3479-fruits-into-baskets-iii/) | Medium |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3693-climbing-stairs-ii/) | Medium |
@@ -284,6 +285,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3228-maximum-number-of-operations-to-move-ones-to-the-end/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -355,6 +357,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3161-block-placement-queries](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3161-block-placement-queries/) | Hard |
 | [3477-fruits-into-baskets-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3479-fruits-into-baskets-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3479-fruits-into-baskets-iii/) | Medium |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -388,6 +391,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3477-fruits-into-baskets-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3479-fruits-into-baskets-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3479-fruits-into-baskets-iii/) | Medium |
+| [3501-maximize-active-section-with-trade-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3721-longest-balanced-subarray-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
 ## Queue
 | Problem Name | Difficulty |
