@@ -161,6 +161,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3721-longest-balanced-subarray-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3872-longest-arithmetic-sequence-after-changing-at-most-one-element/) | Medium |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3946-maximum-number-of-items-from-sale-i/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
@@ -226,6 +227,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2747-count-zero-request-servers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2747-count-zero-request-servers/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3947-maximum-number-of-items-from-sale-ii/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -246,6 +248,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3721-longest-balanced-subarray-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
+| [3842-toggle-light-bulbs](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -361,6 +364,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3360-stone-removal-game](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3360-stone-removal-game/) | Easy |
 | [3477-fruits-into-baskets-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Linear Algebra
 | Problem Name | Difficulty |
 | ------- | ------- |
