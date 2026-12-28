@@ -119,6 +119,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0105-construct-binary-tree-from-preorder-and-inorder-traversal/) | Medium |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0303-range-sum-query-immutable](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
@@ -350,6 +351,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0611-valid-triangle-number](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0611-valid-triangle-number/) | Medium |
 | [1201-ugly-number-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
