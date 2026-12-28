@@ -139,6 +139,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2097-valid-arrangement-of-pairs](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2104-sum-of-subarray-ranges](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2104-sum-of-subarray-ranges/) | Medium |
 | [2179-count-good-triplets-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2256-minimum-average-difference](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2256-minimum-average-difference/) | Medium |
 | [2295-replace-elements-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -280,6 +281,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2060-check-if-an-original-string-exists-given-two-encoded-strings/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2262-total-appeal-of-a-string](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2301-match-substring-after-replacement](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -389,6 +391,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2179-count-good-triplets-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
 | [3161-block-placement-queries](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3161-block-placement-queries/) | Hard |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
@@ -545,6 +548,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2179-count-good-triplets-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
+| [2213-longest-substring-of-one-repeating-character](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [3161-block-placement-queries](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3161-block-placement-queries/) | Hard |
 | [3477-fruits-into-baskets-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3479-fruits-into-baskets-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3479-fruits-into-baskets-iii/) | Medium |
