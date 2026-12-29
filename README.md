@@ -24,6 +24,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3459-length-of-longest-v-shaped-diagonal-segment](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3459-length-of-longest-v-shaped-diagonal-segment/) | Hard |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | Medium |
@@ -159,6 +160,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3500-minimum-cost-to-divide-array-into-subarrays/) | Hard |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3501-maximize-active-section-with-trade-ii/) | Hard |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3505-minimum-operations-to-make-elements-within-k-subarrays-equal/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 | [3665-twisted-mirror-path-count](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3665-twisted-mirror-path-count/) | Medium |
 | [3693-climbing-stairs-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3693-climbing-stairs-ii/) | Medium |
 | [3721-longest-balanced-subarray-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
@@ -202,6 +204,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0672-bulb-switcher-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -269,6 +272,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0847-shortest-path-visiting-all-nodes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -314,6 +318,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0847-shortest-path-visiting-all-nodes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0847-shortest-path-visiting-all-nodes/) | Hard |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1255-maximum-score-words-formed-by-letters/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -479,6 +484,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3530-maximum-profit-from-valid-topological-order-in-dag/) | Hard |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
