@@ -150,6 +150,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2747-count-zero-request-servers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
+| [3072-distribute-elements-into-two-arrays-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3072-distribute-elements-into-two-arrays-ii/) | Hard |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3161-block-placement-queries](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3161-block-placement-queries/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3331-find-subtree-sizes-after-changes/) | Medium |
@@ -378,6 +379,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0640-solve-the-equation](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0640-solve-the-equation/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3072-distribute-elements-into-two-arrays-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3072-distribute-elements-into-two-arrays-ii/) | Hard |
 | [3360-stone-removal-game](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3360-stone-removal-game/) | Easy |
 | [3477-fruits-into-baskets-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -402,6 +404,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2179-count-good-triplets-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
+| [3072-distribute-elements-into-two-arrays-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3072-distribute-elements-into-two-arrays-ii/) | Hard |
 | [3161-block-placement-queries](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3161-block-placement-queries/) | Hard |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3420-count-non-decreasing-subarrays-after-k-operations/) | Hard |
 | [3477-fruits-into-baskets-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3477-fruits-into-baskets-ii/) | Easy |
@@ -549,6 +552,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [2179-count-good-triplets-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
+| [3072-distribute-elements-into-two-arrays-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3072-distribute-elements-into-two-arrays-ii/) | Hard |
 | [3161-block-placement-queries](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3161-block-placement-queries/) | Hard |
 ## Merge Sort
 | Problem Name | Difficulty |
