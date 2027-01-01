@@ -147,6 +147,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2301-match-substring-after-replacement](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2435-paths-in-matrix-whose-sum-is-divisible-by-k/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [2569-handling-sum-queries-after-update](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2569-handling-sum-queries-after-update/) | Hard |
 | [2747-count-zero-request-servers](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2747-count-zero-request-servers/) | Medium |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
@@ -409,6 +410,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [2179-count-good-triplets-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
+| [2569-handling-sum-queries-after-update](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2569-handling-sum-queries-after-update/) | Hard |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
 | [3072-distribute-elements-into-two-arrays-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3072-distribute-elements-into-two-arrays-ii/) | Hard |
