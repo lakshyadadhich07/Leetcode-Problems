@@ -122,6 +122,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0303-range-sum-query-immutable](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0327-count-of-range-sum](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0327-count-of-range-sum/) | Hard |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0477-total-hamming-distance](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0477-total-hamming-distance/) | Medium |
@@ -272,6 +273,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0106-construct-binary-tree-from-inorder-and-postorder-traversal/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0109-convert-sorted-list-to-binary-search-tree/) | Medium |
+| [0327-count-of-range-sum](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0327-count-of-range-sum/) | Hard |
 | [2179-count-good-triplets-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 | [3721-longest-balanced-subarray-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3721-longest-balanced-subarray-ii/) | Hard |
 ## Graph Theory
@@ -373,6 +375,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0278-first-bad-version](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0278-first-bad-version/) | Easy |
+| [0327-count-of-range-sum](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0327-count-of-range-sum/) | Hard |
 | [0611-valid-triangle-number](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0611-valid-triangle-number/) | Medium |
 | [1201-ugly-number-iii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1201-ugly-number-iii/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
@@ -410,6 +413,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0327-count-of-range-sum](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0327-count-of-range-sum/) | Hard |
 | [2179-count-good-triplets-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [2569-handling-sum-queries-after-update](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2569-handling-sum-queries-after-update/) | Hard |
@@ -562,6 +566,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0327-count-of-range-sum](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0327-count-of-range-sum/) | Hard |
 | [2179-count-good-triplets-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2916-subarrays-distinct-element-sum-of-squares-ii/) | Hard |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
@@ -570,10 +575,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Merge Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0327-count-of-range-sum](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0327-count-of-range-sum/) | Hard |
 | [2179-count-good-triplets-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0327-count-of-range-sum](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0327-count-of-range-sum/) | Hard |
 | [2179-count-good-triplets-in-an-array](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/2213-longest-substring-of-one-repeating-character/) | Hard |
 | [3161-block-placement-queries](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/3161-block-placement-queries/) | Hard |
@@ -587,4 +594,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0278-first-bad-version/) | Easy |
+## Treap
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0327-count-of-range-sum](https://github.com/lakshyadadhich07/Leetcode-Problems/tree/main/0327-count-of-range-sum/) | Hard |
 <!---LeetCode Topics End-->
